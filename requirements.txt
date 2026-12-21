@@ -1,4 +1,4 @@
 customtkinter==6.0.0
 darkdetect==0.8.0
 packaging==26.4
-pillow==12.2.0
+pillow==13.0.0
