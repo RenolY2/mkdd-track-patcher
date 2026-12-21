@@ -1,3 +1,4 @@
+audioop-lts==0.2.2; python_version>='3.13'
 customtkinter==6.0.0
 darkdetect==0.8.0
 packaging==26.4
