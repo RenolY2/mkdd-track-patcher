@@ -55,7 +55,7 @@ bundle_dirpath = os.path.join(build_dirpath, bundle_dirname)
 include_files = ["src/resources", "src/tools"]
 build_exe_options = {
     "packages": [],
-    "includes": [],
+    "includes": ["encodings.shift_jis"],
     "excludes": [],
     "optimize": 0,
     "build_exe": bundle_dirpath,
